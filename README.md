@@ -1,29 +1,68 @@
-![logo](https://media.licdn.com/dms/image/v2/D4D16AQGpITNH5NQCPA/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1712495846453?e=2147483647&v=beta&t=sjS3tREnxdrT9A02PGKz8oJiqOTBlkd3or8FXFaIn0Q)
-<h1 align="center">Hi 👋, I'm Aditya Maurya</h1>
-<h3 align="center">A passionate Software Engineer from India</h3>
+<div align="center">
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=F97316&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Aditya+Maurya+%F0%9F%91%8B;Full-Stack+Developer+(MERN+%2B+Next.js);I+build+things+that+run+on+their+own+%E2%9A%99%EF%B8%8F" alt="Typing intro" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=unhiredcoder&label=Profile%20views&color=0e75b6&style=flat" alt="unhiredcoder" /> </p>
-
-- 👨‍💻 All of my projects are available at [https://unhiredcoder.vercel.app](https://unhiredcoder.vercel.app/projects)
-
-- ⚡ Fun fact **I am funny😅**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://in.linkedin.com/in/aditya-maurya-profile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aditya maurya" height="30" width="40" /></a>
+<p>
+  <a href="https://unhiredcoder.live"><img src="https://img.shields.io/badge/Portfolio-unhiredcoder.live-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://in.linkedin.com/in/aditya-maurya-profile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=unhiredcoder&label=Profile%20views&color=F97316&style=for-the-badge" />
 </p>
 
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### 🧑‍💻 About me
+- Full-stack developer from Mumbai, 1+ year shipping production apps with **React, Next.js, Node.js and PostgreSQL**
+- I like backend plumbing: job queues (BullMQ, Redis), WebSockets, worker threads and cron automations
+- Lately: building small tools that automate boring work end to end, scraping, scheduling and AI-written email included
+- Ask me about: Next.js App Router, Prisma, Docker, AWS (EC2, S3, SES)
 
+### 🛠️ Tech stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mongodb,postgres,redis,prisma,tailwind,redux,docker,aws,gcp,go,git,githubactions,vercel&perline=10" />
+</p>
 
-<h3 align="left">Support:</h3>
+### 🚀 Featured projects
+| Project | What it does | Stack |
+|---|---|---|
+| **Project One** | One line on the problem it solves | Next.js · Prisma · PostgreSQL |
+| **Project Two** | One line on the problem it solves | Node.js · BullMQ · Redis |
+| **Project Three** | One line on the problem it solves | React · Socket.IO |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=unhiredcoder&show_icons=true&locale=en&layout=compact" alt="unhiredcoder" /></p>
+<p align="center"><a href="https://unhiredcoder.live">See all projects →</a></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=unhiredcoder&show_icons=true&locale=en" alt="unhiredcoder" /></p>
+### 📊 GitHub stats
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=unhiredcoder&theme=transparent&hide_border=true&ring=F97316&fire=F97316&currStreakLabel=F97316" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unhiredcoder&bg_color=00000000&color=F97316&line=F97316&point=ffffff&hide_border=true&area=true" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=unhiredcoder&" alt="unhiredcoder" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/unhiredcoder/unhiredcoder/output/snake.svg" alt="Snake eating my contributions" />
+</p>
+
+"Project One/Two/Three" ki jagah apne 3 sabse achhe projects daalo. Har ek ki ek line mein likho ki woh kaunsi problem solve karta hai. Recruiter sabse pehle yahi table dekhte hain.
+
+Sabse cool hissa, snake animation: tumhari contribution graph ko ek saanp khata hua dikhta hai. Iske liye profile repo mein .github/workflows/snake.yml banao aur ye daalo:
+
+name: Snake
+on:
+  schedule: [{ cron: "0 0 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: unhiredcoder
+          outputs: dist/snake.svg?color_snake=#F97316&color_dots=#2b2520,#7c2d12,#c2410c,#ea580c,#fb923c
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
